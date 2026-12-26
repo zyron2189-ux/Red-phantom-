@@ -1,0 +1,6 @@
+{
+  "name": "RED PHANTOM: CELL 333",
+  "description": "Mobile first-person Three.js horror survival game set in a dark locked cell. Keep your torch beam on the Phantom before your 60-second battery dies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
